@@ -1,0 +1,191 @@
+ year | orders | active_customers | new_customers | net_revenue_cad | aov_cad | revenue_yoy_pct | new_cust_yoy_pct | gross_margin_after_returns_pct 
+------+--------+------------------+---------------+-----------------+---------+-----------------+------------------+--------------------------------
+ 2022 |  12584 |             9363 |          9363 |         3299535 |  262.20 |                 |                  |                           44.1
+ 2023 |  21930 |            15236 |         12208 |         5835106 |  266.08 |            76.8 |             30.4 |                           44.8
+ 2024 |  25512 |            17423 |         11784 |         7038592 |  275.89 |            20.6 |             -3.5 |                           48.7
+ 2025 |  26879 |            18231 |         11128 |         7464347 |  277.70 |             6.0 |             -5.6 |                           50.0
+(4 rows)
+
+ month | seasonality_index | avg_monthly_revenue_cad 
+-------+-------------------+-------------------------
+ Jan   |              0.88 |                  433642
+ Feb   |              0.52 |                  254132
+ Mar   |              0.66 |                  324832
+ Apr   |              0.84 |                  413752
+ May   |              0.94 |                  463668
+ Jun   |              0.99 |                  486677
+ Jul   |              0.92 |                  454923
+ Aug   |              0.99 |                  488346
+ Sep   |              0.88 |                  435646
+ Oct   |              1.10 |                  543969
+ Nov   |              1.73 |                  850478
+ Dec   |              1.54 |                  759330
+(12 rows)
+
+ year | black_friday | bfcm_revenue_cad | pct_of_annual_revenue | avg_discount_pct 
+------+--------------+------------------+-----------------------+------------------
+ 2022 | 2022-11-25   |           195828 |                   5.9 |             21.5
+ 2023 | 2023-11-24   |           303595 |                   5.2 |             20.6
+ 2024 | 2024-11-29   |           352232 |                   5.0 |             23.2
+ 2025 | 2025-11-28   |           339090 |                   4.5 |             23.0
+(4 rows)
+
+      category      | q1_pct | q2_pct | q3_pct | q4_pct | total_net_cad 
+--------------------+--------+--------+--------+--------+---------------
+ Outerwear          |   23.1 |    9.9 |   14.0 |   53.0 |       7883459
+ Camping            |    9.8 |   39.9 |   32.7 |   17.6 |       5534354
+ Footwear           |   13.8 |   30.6 |   28.8 |   26.8 |       4326310
+ Fleece & Midlayers |   21.6 |   14.3 |   20.2 |   43.8 |       2009486
+ Packs & Bags       |   13.2 |   28.6 |   30.9 |   27.2 |       1884231
+ Accessories        |   15.6 |   19.1 |   22.1 |   43.2 |       1126025
+ Base Layers        |   26.9 |   11.2 |   13.7 |   48.2 |        873714
+(7 rows)
+
+ year | new_customer_revenue | returning_customer_revenue | returning_share_pct 
+------+----------------------+----------------------------+---------------------
+ 2022 |              2431438 |                     868097 |                26.3
+ 2023 |              3154886 |                    2680219 |                45.9
+ 2024 |              3153714 |                    3884878 |                55.2
+ 2025 |              2974763 |                    4489584 |                60.1
+(4 rows)
+
+ cohort  | customers | repeat_within_12m_pct 
+---------+-----------+-----------------------
+ 2022-Q1 |      1436 |                  42.2
+ 2022-Q2 |      2105 |                  40.9
+ 2022-Q3 |      2238 |                  40.9
+ 2022-Q4 |      3584 |                  37.2
+ 2023-Q1 |      2206 |                  39.5
+ 2023-Q2 |      2938 |                  40.6
+ 2023-Q3 |      2847 |                  40.1
+ 2023-Q4 |      4217 |                  37.7
+ 2024-Q1 |      2398 |                  36.5
+ 2024-Q2 |      2751 |                  39.4
+ 2024-Q3 |      2725 |                  40.8
+ 2024-Q4 |      3910 |                  34.6
+(12 rows)
+
+ first_order_discount_band | customers | repeat_within_12m_pct | avg_12m_net_revenue_cad | avg_12m_gross_profit_cad 
+---------------------------+-----------+-----------------------+-------------------------+--------------------------
+ 0% (full price)           |     17199 |                  42.9 |                  448.45 |                   222.63
+ 1-14%                     |      6670 |                  42.4 |                  421.76 |                   196.77
+ 15-29%                    |      4557 |                  37.5 |                  333.67 |                   131.87
+ 30%+                      |      4929 |                  20.8 |                  234.29 |                    73.91
+(4 rows)
+
+ acquisition_channel | new_customers | pct_acquired_at_30_plus | pct_repeat_ever 
+---------------------+---------------+-------------------------+-----------------
+ Paid Social         |          9192 |                    47.4 |            29.4
+ Paid Search         |          9291 |                     7.7 |            43.9
+ Organic Search      |         11556 |                     7.5 |            45.2
+ Direct              |          6469 |                     7.3 |            48.7
+ Referral            |          4457 |                     7.2 |            48.0
+ Affiliate           |          3518 |                     4.9 |            36.0
+(6 rows)
+
+   channel   | year | spend_cad | new_customers | cac_cad 
+-------------+------+-----------+---------------+---------
+ Affiliate   | 2022 |     18860 |           663 |   28.45
+ Affiliate   | 2023 |     28711 |           918 |   31.28
+ Affiliate   | 2024 |     30935 |           966 |   32.02
+ Affiliate   | 2025 |     32321 |           971 |   33.29
+ Paid Search | 2022 |     88728 |          2113 |   41.99
+ Paid Search | 2023 |    127383 |          2595 |   49.09
+ Paid Search | 2024 |    134581 |          2416 |   55.70
+ Paid Search | 2025 |    132981 |          2167 |   61.37
+ Paid Social | 2022 |     60514 |          1514 |   39.97
+ Paid Social | 2023 |    124280 |          2273 |   54.68
+ Paid Social | 2024 |    189188 |          2631 |   71.91
+ Paid Social | 2025 |    235343 |          2774 |   84.84
+(12 rows)
+
+ acquisition_channel | customers | avg_12m_gross_profit_cad | cac_cad | gp_to_cac_ratio 
+---------------------+-----------+--------------------------+---------+-----------------
+ Affiliate           |      2547 |                   154.75 |   30.82 |            5.02
+ Paid Search         |      7124 |                   189.49 |   49.23 |            3.85
+ Paid Social         |      6418 |                   127.45 |   58.27 |            2.19
+ Direct              |      4978 |                   213.64 |         |                
+ Organic Search      |      8855 |                   199.06 |         |                
+ Referral            |      3433 |                   209.29 |         |                
+(6 rows)
+
+      category      | units_sold | unit_return_rate_pct | refunds_cad 
+--------------------+------------+----------------------+-------------
+ Footwear           |      27320 |                 16.1 |      724493
+ Outerwear          |      30926 |                 15.2 |     1167411
+ Fleece & Midlayers |      20793 |                  8.9 |      176818
+ Packs & Bags       |      16198 |                  6.7 |      128547
+ Base Layers        |      15993 |                  6.1 |       55897
+ Camping            |      27768 |                  5.5 |      298467
+ Accessories        |      29003 |                  3.1 |       33606
+(7 rows)
+
+                   product_name                    |   category   | units_sold | return_rate_pct | category_rate_pct | times_category_rate 
+---------------------------------------------------+--------------+------------+-----------------+-------------------+---------------------
+ Ridgeline Cirque Women's Insulated Jacket         | Outerwear    |       1116 |            39.0 |              15.2 |                 2.6
+ Ridgeline Cirque Men's Insulated Jacket           | Outerwear    |        979 |            38.5 |              15.2 |                 2.5
+ Ridgeline Granite Men's Insulated Gloves          | Accessories  |        340 |             5.9 |               3.1 |                 1.9
+ Ridgeline Corrie Hip Pack                         | Packs & Bags |        332 |            12.3 |               6.7 |                 1.8
+ Talus Gear Summit Sun Hoody                       | Accessories  |       1409 |             5.3 |               3.1 |                 1.7
+ Ridgeline Larch Men's Hiking Boot                 | Footwear     |       3757 |            28.2 |              16.1 |                 1.7
+ Talus Gear Moraine Water Filter                   | Camping      |        814 |             8.8 |               5.5 |                 1.6
+ Ridgeline Raven Travel Pack 40L                   | Packs & Bags |        560 |            11.1 |               6.7 |                 1.6
+ Glacier Line Algonquin Women's Lightweight Tights | Base Layers  |        458 |             9.2 |               6.1 |                 1.5
+ Ridgeline Cascade Women's Toque                   | Accessories  |        887 |             4.7 |               3.1 |                 1.5
+(10 rows)
+
+       version        |      reason      | returns | pct_of_version_returns 
+----------------------+------------------+---------+------------------------
+ Cirque v1 (Sep 2024) | Too Small        |     587 |                   72.3
+ Cirque v1 (Sep 2024) | Changed Mind     |     129 |                   15.9
+ Cirque v1 (Sep 2024) | Defective        |      55 |                    6.8
+ Cirque v1 (Sep 2024) | Too Large        |      41 |                    5.0
+ Cirque v2 (Aug 2025) | Too Small        |      32 |                   29.9
+ Cirque v2 (Aug 2025) | Too Large        |      28 |                   26.2
+ Cirque v2 (Aug 2025) | Changed Mind     |      27 |                   25.2
+ Cirque v2 (Aug 2025) | Not As Described |       8 |                    7.5
+ Cirque v2 (Aug 2025) | Defective        |       7 |                    6.5
+ Cirque v2 (Aug 2025) | Arrived Too Late |       5 |                    4.7
+(10 rows)
+
+ quarter | maple_freight | northstar_parcel | swiftship | maple_pct_9plus_days 
+---------+---------------+------------------+-----------+----------------------
+ 2022-Q1 |           6.1 |              6.2 |       6.1 |                  5.9
+ 2022-Q2 |           5.9 |              6.1 |       5.9 |                  3.4
+ 2022-Q3 |           5.9 |              6.0 |       6.2 |                  4.7
+ 2022-Q4 |           7.3 |              7.2 |       7.2 |                 30.1
+ 2023-Q1 |           6.0 |              6.0 |       6.0 |                  4.2
+ 2023-Q2 |           6.0 |              5.9 |       6.0 |                  3.3
+ 2023-Q3 |           6.0 |              5.9 |       6.0 |                  4.3
+ 2023-Q4 |           7.3 |              7.1 |       7.3 |                 27.2
+ 2024-Q1 |           5.9 |              5.9 |       6.1 |                  3.6
+ 2024-Q2 |           6.0 |              6.0 |       6.0 |                  4.2
+ 2024-Q3 |           6.0 |              6.1 |       5.9 |                  4.3
+ 2024-Q4 |          14.6 |              7.2 |       7.0 |                 89.4
+ 2025-Q1 |           9.8 |              6.1 |       6.1 |                 48.2
+ 2025-Q2 |           6.0 |              6.0 |       6.0 |                  4.2
+ 2025-Q3 |           6.0 |              6.1 |       6.1 |                  4.6
+ 2025-Q4 |           7.2 |              7.1 |       7.3 |                 26.4
+(16 rows)
+
+             period             | carrier_group  | customers | avg_delivery_days | reordered_within_180d_pct 
+--------------------------------+----------------+-----------+-------------------+---------------------------
+ Prior year (Oct 2023-Jan 2024) | Maple Freight  |      1015 |               7.0 |                      32.6
+ Prior year (Oct 2023-Jan 2024) | Other carriers |      1246 |               7.0 |                      33.7
+ Incident (Oct 2024-Jan 2025)   | Maple Freight  |      1106 |              15.3 |                      16.7
+ Incident (Oct 2024-Jan 2025)   | Other carriers |      1304 |               7.0 |                      34.7
+(4 rows)
+
+            period             | orders | orders_per_day | avg_unit_price_cad | aov_cad | net_revenue_cad 
+-------------------------------+--------+----------------+--------------------+---------+-----------------
+ Mar-May 2023 (control)        |   4322 |           47.0 |             150.64 |  271.94 |         1175334
+ Dec 2023-Feb 2024 (before)    |   6321 |           69.5 |             142.05 |  249.06 |         1574321
+ Mar-May 2024 (after increase) |   5001 |           54.4 |             160.31 |  284.12 |         1420888
+(3 rows)
+
+       brand_type        | net_revenue_cad | revenue_share_pct | gross_margin_after_returns_pct 
+-------------------------+-----------------+-------------------+--------------------------------
+ Third-party brands      |        12333173 |              52.2 |                           38.2
+ Ridgeline (house brand) |        11304406 |              47.8 |                           58.0
+(2 rows)
+

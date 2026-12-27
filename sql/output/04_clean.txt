@@ -1,0 +1,10 @@
+                        validation                        | failures 
+----------------------------------------------------------+----------
+ orders lost beyond the expected duplicates + test orders |        0
+ customers with unmapped region                           |        0
+ orders with unknown currency                             |        0
+ currency does not match ship country                     |        0
+ returned more units than were bought                     |        0
+ order subtotal does not reconcile with its lines         |        0
+(6 rows)
+

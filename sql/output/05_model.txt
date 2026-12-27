@@ -1,0 +1,10 @@
+     table_name      | row_count 
+---------------------+-----------
+ dim_products        |       354
+ fct_marketing_daily |      5844
+ fct_returns         |     15139
+ dim_customers       |     48858
+ fct_order_items     |    159506
+ fct_orders          |     88621
+(6 rows)
+

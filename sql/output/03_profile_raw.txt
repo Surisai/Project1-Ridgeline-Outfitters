@@ -1,0 +1,28 @@
+      table      |                         check                          | rows_affected 
+-----------------+--------------------------------------------------------+---------------
+ customers       | province_state not a 2-letter code                     |         14427
+ customers       | signup_date in MM/DD/YYYY format                       |          4391
+ customers       | email has leading/trailing spaces or capitals          |          2136
+ customers       | country not an ISO code                                |          1426
+ customers       | email missing                                          |          1102
+ customers       | duplicate accounts (same email, different id)          |           821
+ customers       | birth_year implausible (<1925 or >2009)                |           315
+ customers       | QA / test accounts                                     |            25
+ marketing_spend | channel label non-standard                             |           265
+ marketing_spend | missing channel-days in the date range                 |            34
+ order_items     | discount_amount missing                                |         36577
+ order_items     | negative quantity                                      |           143
+ order_items     | unit_price > 20x list price (cents keyed as dollars)   |           100
+ orders          | currency label non-standard or missing                 |          9017
+ orders          | delivered but no delivered_date                        |          1551
+ orders          | device missing                                         |           700
+ orders          | exact duplicate rows                                   |           533
+ orders          | test orders (total <= $0.01)                           |           140
+ orders          | customer_id not found in customers                     |             0
+ products        | category casing / whitespace inconsistent              |            25
+ products        | product_name has leading/trailing spaces               |            12
+ returns         | reason label inconsistent (UPPER_SNAKE)                |           776
+ returns         | orphan (no matching order line)                        |            40
+ returns         | return_date before order date (placeholder 1970-01-01) |            25
+(24 rows)
+

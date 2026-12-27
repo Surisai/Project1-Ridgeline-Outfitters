@@ -1,0 +1,11 @@
+   table_name    | row_count 
+-----------------+-----------
+ products        |       354
+ fx_rates        |        48
+ marketing_spend |      5810
+ returns         |     15179
+ customers       |     49704
+ orders          |     89294
+ order_items     |    159646
+(7 rows)
+
